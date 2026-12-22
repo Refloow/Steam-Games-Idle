@@ -94,8 +94,8 @@ Project is made open source and **free for all.**<br>
 ### `Policies & Agreements`
 > **[User Agreement](https://github.com/OSL-Works/Steam-Games-Idle/blob/master/.github/USER_AGREEMENT.md)**<br>
 > **[Privacy Policy](https://github.com/OSL-Works/Steam-Games-Idle/blob/master/.github/PRIVACY.md)**<br>
-### `FAQ`
-> **[Frequently Asked Questions]()**(currenty writing)<br>
+### `Run 24/7 Without CMD Windows`
+> **[Refloow Process Manager (Free Desktop Supervisor)](https://refloow.com/open-source-software/refloow-process-manager)** · **[24/7 Setup Guide](https://refloow.com/open-source-software/guides/how-to-run-steam-bot-24-7-free-pc)**<br>
 
 <hr>
 
